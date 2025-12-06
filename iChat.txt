@@ -93,3 +93,105 @@ Hi Charlie, you have successfully connected to the chat
 Charlie:  hi guys
 Charlie:  hi guys
 Charlie:  hi guys
+Alice:  is that a dog?
+Alice:  is that a dog?
+Charlie:  yes it is
+Charlie:  yes it is
+Hi Alice, you have successfully connected to the chat
+Hi Bon, you have successfully connected to the chat
+Hi Charlie, you have successfully connected to the chat
+Charlie:  HI
+Charlie:  HI
+Charlie:  HI
+Alice:  are you sure?
+Alice:  are you sure?
+Alice:  are you sure?
+Bon:  true
+Bon:  true
+Bon:  true
+Hi dydx, you have successfully connected to the chat
+[History] Charlie:  HI
+
+[History] Alice:  are you sure?
+
+[History] Bon:  true
+
+dydx:  hi there
+dydx:  hi there
+dydx:  hi there
+dydx:  hi there
+Hi Alice, you have successfully connected to the chat
+Alice:  A
+Alice:  B
+Alice:  c
+Alice:  say$ C
+Alice:  d
+Alice:  e
+Hi Bon, you have successfully connected to the chat
+[History] Alice:  A
+
+[History] Alice:  B
+
+[History] Alice:  c
+
+[History] Alice:  say$ C
+
+[History] Alice:  d
+
+[History] Alice:  e
+
+Bon:  e
+Bon:  e
+Bon:  f
+Bon:  f
+Bon:  g
+Bon:  g
+Hi Charlie, you have successfully connected to the chat
+[History] Alice:  A
+
+[History] Alice:  B
+
+[History] Alice:  c
+
+[History] Alice:  say$ C
+
+[History] Alice:  d
+
+[History] Alice:  e
+
+[History] Bon:  e
+
+[History] Bon:  f
+
+[History] Bon:  g
+
+Alice:  whait
+Alice:  whait
+Alice:  whait
+Hi Alice, you have successfully connected to the chat
+Alice:  1
+Alice:  2
+Alice:  3
+Alice:  4
+Hi Bon, you have successfully connected to the chat
+[History] Alice:  1
+
+[History] Alice:  2
+
+[History] Alice:  3
+
+[History] Alice:  4
+
+Bon:  dhadsfhasdfk
+Bon:  dhadsfhasdfk
+Hi Charlie, you have successfully connected to the chat
+[History] Alice:  1
+
+[History] Alice:  2
+
+[History] Alice:  3
+
+[History] Alice:  4
+
+[History] Bon:  dhadsfhasdfk
+

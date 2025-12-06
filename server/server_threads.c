@@ -5,6 +5,19 @@
 
 #include "server.h"
 
+// ===== PE1 History Prototypes =====
+void history_add(const char *msg);
+void history_send_to(client_t *c);
+
+
+
+history_buffer_t g_history = {
+    .count = 0,
+    .start = 0,
+    .lock  = PTHREAD_MUTEX_INITIALIZER
+};
+
+
 void *server_listener_thread(void *arg)
 {
     int sd = *(int *)arg;
@@ -125,6 +138,9 @@ void handle_conn(request_t *req, const char *name)
              "Hi %s, you have successfully connected to the chat\n", c->name);
 
     udp_socket_write(req->sd, &req->addr, buf, strlen(buf) + 1);
+    history_send_to(c);
+
+
 }
 
 int is_muted(client_t *receiver, const char *sender)
@@ -146,16 +162,22 @@ void handle_say(request_t *req, const char *msg)
     char buf[BUFFER_SIZE];
     snprintf(buf, sizeof(buf), "%s: %s\n", sender->name, msg);
 
+    history_add(buf);
+
     pthread_rwlock_rdlock(&client_lock);
+
     client_t *cur = client_list;
     while (cur) {
         if (!is_muted(cur, sender->name)) {
-            udp_socket_write(req->sd, &cur->addr, buf, strlen(buf) + 1);
+            udp_socket_write(req->sd, &cur->addr,
+                             buf, strlen(buf) + 1);
         }
         cur = cur->next;
     }
+
     pthread_rwlock_unlock(&client_lock);
 }
+
 
 void handle_disconn(request_t *req)
 {
@@ -359,5 +381,50 @@ void *inactive_monitor_thread(void *arg)
         }
         pthread_rwlock_unlock(&client_lock);
     }
+}
+
+// ===== PE1: History Buffer Helpers =====
+
+void history_add(const char *msg)
+{
+    pthread_mutex_lock(&g_history.lock);
+
+    int idx;
+
+    if (g_history.count < HISTORY_SIZE) {
+        // buffer not full yet
+        idx = (g_history.start + g_history.count) % HISTORY_SIZE;
+        g_history.count++;
+    } else {
+        // overwrite oldest entry
+        idx = g_history.start;
+        g_history.start = (g_history.start + 1) % HISTORY_SIZE;
+    }
+
+    snprintf(g_history.messages[idx], BUFFER_SIZE, "%s", msg);
+
+    pthread_mutex_unlock(&g_history.lock);
+}
+
+void history_send_to(client_t *c)
+{
+    pthread_mutex_lock(&g_history.lock);
+
+    int idx = g_history.start;
+
+    for (int i = 0; i < g_history.count; i++) {
+        char buf[BUFFER_SIZE];
+        snprintf(buf, sizeof(buf),
+                 "[History] %s\n", g_history.messages[idx]);
+
+        udp_socket_write(g_server_sd,
+                         &c->addr,
+                         buf,
+                         strlen(buf) + 1);
+
+        idx = (idx + 1) % HISTORY_SIZE;
+    }
+
+    pthread_mutex_unlock(&g_history.lock);
 }
 

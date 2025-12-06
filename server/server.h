@@ -8,6 +8,18 @@
 #include "../common/protocol.h"
 #include "../common/udp.h"
 
+#define HISTORY_SIZE 15
+
+typedef struct {
+    char messages[HISTORY_SIZE][BUFFER_SIZE];
+    int  count;    // number of valid messages (0..HISTORY_SIZE)
+    int  start;    // index of oldest message
+    pthread_mutex_t lock;
+} history_buffer_t;
+
+extern history_buffer_t g_history;
+
+
 // ===== Muted list =====
 typedef struct muted_node {
     char name[MAX_NAME_LEN];
@@ -32,7 +44,10 @@ typedef struct {
 
 // ===== Global state =====
 extern client_t *client_list;
+extern int g_server_sd;
 extern pthread_rwlock_t client_lock;
+
+
 
 // ===== Thread entry points =====
 void *server_listener_thread(void *arg);

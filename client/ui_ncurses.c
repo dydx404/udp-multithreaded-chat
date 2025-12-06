@@ -7,32 +7,28 @@
 static WINDOW *chat_win = NULL;
 static WINDOW *input_win = NULL;
 
-void ui_init()
+void ui_init(void)
 {
     initscr();
-
-    cbreak();        // ✅ simpler than raw()
-    noecho();        // ✅ do not echo input
+    cbreak();
+    noecho();
     keypad(stdscr, TRUE);
+    curs_set(1);
 
-    // ✅ Explicitly bind input to stdin
-    setvbuf(stdin, NULL, _IONBF, 0);
-
-    // ✅ Kill mouse completely
+    // Disable mouse completely
     mousemask(0, NULL);
-    mouseinterval(0);
 
-    int rows, cols;
-    getmaxyx(stdscr, rows, cols);
+    int height = LINES;
+    int width  = COLS;
 
+    int chat_height  = height - 3;
     int input_height = 3;
-    int chat_height = rows - input_height;
 
-    chat_win  = newwin(chat_height, cols, 0, 0);
-    input_win = newwin(input_height, cols, chat_height, 0);
+    chat_win = newwin(chat_height, width, 0, 0);
+    input_win = newwin(input_height, width, chat_height, 0);
 
-    scrollok(chat_win, TRUE);
-    keypad(input_win, TRUE);
+    scrollok(chat_win, TRUE);      // ✅ Allow scrolling
+    nodelay(input_win, FALSE);    // ✅ Blocking input
 
     box(input_win, 0, 0);
 
