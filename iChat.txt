@@ -1,0 +1,95 @@
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Alice:  hello
+Alice:  hello
+Bob (private): Hi privately
+Bob:  Can you hear me?
+Bob:  Can you hear me?
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Bob:  Can you hear me?
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Alice:  Hello everyone
+Alice:  Hello everyone
+Bob (private): Secret hello
+You are now known as  Alice2
+Bob:  Are you renamed?
+Bob:  Are you renamed?
+Bob:  Yes, I changed my name
+Bob:  Yes, I changed my name
+ Alice2:  Yes, I changed my name
+ Alice2:  Yes, I changed my name
+Disconnected. Bye!
+Disconnected. Bye!
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Bob:  Can you hear me?
+Unmuted Bob
+Bob:  I am back
+Bob:  I am back
+Disconnected. Bye!
+Alice:  Is Bob gone?
+Hi Bob, you have successfully connected to the chat
+Alice:  Welcome back
+Alice:  Welcome back
+Hi Admin, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Hi Admin, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Hi Admin, you have successfully connected to the chat
+Bob:  txt
+Bob:  txt
+Bob:  txt
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Hi Admin, you have successfully connected to the chat
+Bob has been removed from the chat
+You have been removed from the chat
+Bob has been removed from the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Hi Admin, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Bob:  hi
+Bob:  hi
+Alice:  hi there
+Alice:  hi there
+Hi Alice, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Alice:  anyone?
+Alice:  anyone?
+Bob:  yep
+Bob:  yep
+Bob:  yes 
+Alice:  hi there
+Bob:  yes 
+Alice:  hi there
+Alice:  wait what?
+Alice:  hi
+Bob:  fuck
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bob, you have successfully connected to the chat
+Alice:  hello
+Alice:  hello
+Bob:  what the fuck?
+Bob:  what the fuck?
+Hi Charlie, you have successfully connected to the chat
+Charlie:  hi guys
+Charlie:  hi guys
+Charlie:  hi guys
