@@ -31,12 +31,13 @@ int main(void)
                    &g_server_sd);
 
     //  PE2 paused for now (do NOT start inactive monitor yet)
-    /*
+    
     pthread_t monitor_tid;
+    setbuf(stdout, NULL);
     pthread_create(&monitor_tid, NULL,
                    inactive_monitor_thread,
                    &g_server_sd);
-    */
+    
 
     // 4️ Wait for listener (server runs forever)
     pthread_join(listener_tid, NULL);

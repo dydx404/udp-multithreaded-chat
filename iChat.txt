@@ -195,3 +195,47 @@ Hi Charlie, you have successfully connected to the chat
 
 [History] Bon:  dhadsfhasdfk
 
+Hi Alice, you have successfully connected to the chat
+Hi Bon, you have successfully connected to the chat
+Hi Charlie, you have successfully connected to the chat
+Alice:  speak
+Alice:  speak
+Alice:  speak
+Bon:  I also say
+Bon:  I also say
+Bon:  I also say
+Charlie:  nomore
+Charlie:  nomore
+Charlie:  nomore
+Alice:  do I still
+Alice:  do I still
+Alice:  do I still
+Hi Alice, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Alice:  anything?
+Hi Alice, you have successfully connected to the chat
+Alice:  time is ticking
+Alice:  can I still talk?
+Hi Alice, you have successfully connected to the chat
+Hi Bon, you have successfully connected to the chat
+Hi Charlie, you have successfully connected to the chat
+Alice:  can I still
+Alice:  can I still
+Alice:  can I still
+Bon:  talk?
+Bon:  talk?
+Bon:  talk?
+Hi Alice, you have successfully connected to the chat
+Hi Bon, you have successfully connected to the chat
+Alice removed due to inactivity
+Hi Alice, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Alice, you have successfully connected to the chat
+Hi Bon, you have successfully connected to the chat
+Hi Charlie, you have successfully connected to the chat
+Alice removed due to inactivity
+Alice removed due to inactivity
+Alice removed due to inactivity
+Bon removed due to inactivity
+Bon removed due to inactivity
+Charlie removed due to inactivity

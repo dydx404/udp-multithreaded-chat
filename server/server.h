@@ -31,9 +31,14 @@ typedef struct client {
     struct sockaddr_in addr;
     char name[MAX_NAME_LEN];
     muted_node_t *muted;
-    time_t last_active;
+
+    time_t last_active;        // last activity time (PE2)
+    int    ping_outstanding;  // whether ping$ is active
+    time_t ping_sent_time;    // when ping$ was sent
+
     struct client *next;
 } client_t;
+
 
 // ===== Request wrapper for thread =====
 typedef struct {
